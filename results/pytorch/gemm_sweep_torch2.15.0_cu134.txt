@@ -1,0 +1,16 @@
+2.15.0+cu134 13.4
+USDT:2026-11-30 02:38:40 10857:10857 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-30 02:38:40 10857:10857 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ 1024x 1024x 1024 N   2.32 TFLOPS  ['volta_sgemm_32x128_nn']
+USDT:2026-11-30 02:38:40 10857:10857 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-30 02:38:40 10857:10857 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ 2048x 2048x 2048 N   2.60 TFLOPS  ['volta_sgemm_32x128_nn']
+USDT:2026-11-30 02:38:41 10857:10857 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-30 02:38:41 10857:10857 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ 4096x 4096x 4096 N   2.91 TFLOPS  ['volta_sgemm_32x128_nn']
+USDT:2026-11-30 02:38:50 10857:10857 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-30 02:38:50 10857:10857 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ 8192x 8192x 8192 N   2.89 TFLOPS  ['volta_sgemm_32x128_nn']
+USDT:2026-11-30 02:38:57 10857:10857 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-11-30 02:38:57 10857:10857 SyncActivityProfilerHandler.cpp:46] profiler_stop
+ 4096x 8192x 8192 T   1.92 TFLOPS  ['volta_sgemm_32x128_tn']

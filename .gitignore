@@ -1,0 +1,17 @@
+# build outputs
+sgemm_algo_cu12
+sgemm_algo_cu13
+sgemm_autotune
+sgemm_algo6
+sgemm_default_cu12
+# generated sources (scripts/nsys.sh makes them with sed)
+src/sgemm_autotune.cu
+src/sgemm_algo6.cu
+# Nsight Systems exports (regenerate from .nsys-rep)
+*.sqlite
+*.qdstrm
+# downloaded cuBLAS wheels (about 0.4 to 0.6 GB each)
+cublas_wheels/
+# container images (several GB each)
+img/
+*.sif

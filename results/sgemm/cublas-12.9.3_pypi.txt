@@ -1,0 +1,90 @@
+### 2026-11-30T02:33:23-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.0-cuda12.6-cudnn9-devel.sif | /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib
+	libcublas.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublas.so.12 (0x00007f01b6200000)
+	libcublasLt.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublasLt.so.12 (0x00007f0183a00000)
+cuBLAS 120903, n=4096
+DEFAULT   4.89 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.40 TFLOPS
+ALGO2     2.93 TFLOPS
+ALGO3     4.36 TFLOPS
+ALGO4     3.27 TFLOPS
+ALGO5     4.68 TFLOPS
+ALGO6     4.84 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.56 TFLOPS
+ALGO11    4.69 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.90 TFLOPS
+ALGO19    3.40 TFLOPS
+ALGO20    4.07 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+
+### 2026-11-30T02:34:28-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.0-cuda12.6-cudnn9-devel.sif | /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib
+	libcublas.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublas.so.12 (0x00007f31ae600000)
+	libcublasLt.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublasLt.so.12 (0x00007f317be00000)
+cuBLAS 120903, n=4096
+DEFAULT   4.76 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.35 TFLOPS
+ALGO2     2.84 TFLOPS
+ALGO3     4.23 TFLOPS
+ALGO4     3.17 TFLOPS
+ALGO5     4.56 TFLOPS
+ALGO6     4.70 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.42 TFLOPS
+ALGO11    4.56 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.84 TFLOPS
+ALGO19    3.32 TFLOPS
+ALGO20    3.99 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+
+### 2026-11-30T02:35:33-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.0-cuda12.6-cudnn9-devel.sif | /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib
+	libcublas.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublas.so.12 (0x00007fbaefa00000)
+	libcublasLt.so.12 => /scratch/wpaik/cublas_wheels/12.9.3.13/nvidia/cublas/lib/libcublasLt.so.12 (0x00007fbabd200000)
+cuBLAS 120903, n=4096
+DEFAULT   4.66 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.33 TFLOPS
+ALGO2     2.79 TFLOPS
+ALGO3     4.17 TFLOPS
+ALGO4     3.12 TFLOPS
+ALGO5     4.50 TFLOPS
+ALGO6     4.63 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.36 TFLOPS
+ALGO11    4.51 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.80 TFLOPS
+ALGO19    3.28 TFLOPS
+ALGO20    3.93 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+

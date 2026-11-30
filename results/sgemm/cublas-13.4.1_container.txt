@@ -1,0 +1,93 @@
+### 2026-11-30T02:33:48-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.1-cuda13.2-cudnn9-devel.sif | container cuBLAS
+	libcublas.so.13 => /usr/local/cuda/lib64/libcublas.so.13 (0x00007fe1f2000000)
+	libcublasLt.so.13 => /usr/local/cuda/lib64/libcublasLt.so.13 (0x00007fe1cd600000)
+cuBLAS 130401, n=4096
+DEFAULT   2.89 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.38 TFLOPS
+ALGO2     2.89 TFLOPS
+ALGO3     4.30 TFLOPS
+ALGO4     3.24 TFLOPS
+ALGO5     4.63 TFLOPS
+ALGO6     4.78 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.48 TFLOPS
+ALGO11    4.63 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.88 TFLOPS
+ALGO19    3.37 TFLOPS
+ALGO20    4.03 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+AUTOTUNE  2.89 TFLOPS
+
+### 2026-11-30T02:34:53-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.1-cuda13.2-cudnn9-devel.sif | container cuBLAS
+	libcublas.so.13 => /usr/local/cuda/lib64/libcublas.so.13 (0x00007f8772e00000)
+	libcublasLt.so.13 => /usr/local/cuda/lib64/libcublasLt.so.13 (0x00007f874e400000)
+cuBLAS 130401, n=4096
+DEFAULT   2.83 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.35 TFLOPS
+ALGO2     2.83 TFLOPS
+ALGO3     4.20 TFLOPS
+ALGO4     3.16 TFLOPS
+ALGO5     4.52 TFLOPS
+ALGO6     4.68 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.41 TFLOPS
+ALGO11    4.53 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.82 TFLOPS
+ALGO19    3.29 TFLOPS
+ALGO20    3.94 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+AUTOTUNE  2.81 TFLOPS
+
+### 2026-11-30T02:35:59-05:00 | corsair-01 | NVIDIA GeForce GTX 1660 SUPER | pytorch_2.14.1-cuda13.2-cudnn9-devel.sif | container cuBLAS
+	libcublas.so.13 => /usr/local/cuda/lib64/libcublas.so.13 (0x00007f1be1e00000)
+	libcublasLt.so.13 => /usr/local/cuda/lib64/libcublasLt.so.13 (0x00007f1bbd400000)
+cuBLAS 130401, n=4096
+DEFAULT   2.79 TFLOPS
+ALGO0    not supported (status 15)
+ALGO1     1.34 TFLOPS
+ALGO2     2.78 TFLOPS
+ALGO3     4.15 TFLOPS
+ALGO4     3.12 TFLOPS
+ALGO5     4.47 TFLOPS
+ALGO6     4.61 TFLOPS
+ALGO7    not supported (status 15)
+ALGO8    not supported (status 15)
+ALGO9    not supported (status 15)
+ALGO10    4.33 TFLOPS
+ALGO11    4.47 TFLOPS
+ALGO12   not supported (status 15)
+ALGO13   not supported (status 15)
+ALGO14   not supported (status 15)
+ALGO15   not supported (status 15)
+ALGO16   not supported (status 15)
+ALGO17   not supported (status 15)
+ALGO18    2.79 TFLOPS
+ALGO19    3.25 TFLOPS
+ALGO20    3.90 TFLOPS
+ALGO21   not supported (status 15)
+ALGO22   not supported (status 15)
+ALGO23   not supported (status 15)
+AUTOTUNE  2.79 TFLOPS
+
