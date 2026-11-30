@@ -7,8 +7,8 @@ Starting with cuBLAS 13.0.0, `cublasGemmEx` with `CUBLAS_GEMM_DEFAULT` selects `
 - Explicit algorithms (`CUBLAS_GEMM_ALGO0` to `ALGO23`) give the same results on 12.9.3 and 13.x, within 1.4%.
 - `CUBLAS_GEMM_AUTOTUNE` (new in 13.0) does not help. On this GPU it benchmarks only `volta_sgemm_32x128_nn` and a `magma_sgemmEx_kernel`. The 128x128 kernel is not one of its candidates.
 
-- NVIDIA bug: [7168359](https://developer.nvidia.com/bugs/7168359)
-- Forum thread: [FILL: link]
+- NVIDIA bug: 7168359
+- Forum thread: [Link](https://forums.developer.nvidia.com/t/cublas-13-x-picks-volta-sgemm-32x128-for-large-fp32-gemm-on-sm-75-gtx-1660-super-1-7x-slower-than-12-9-3/390561)
 
 ## Results
 
