@@ -1,5 +1,7 @@
 # cuBLAS 13 picks a slow FP32 GEMM kernel on sm_75 (GTX 1660 SUPER)
 
+**Status (2026-12-18):** NVIDIA confirmed the issue and verified a fix for an upcoming CUDA release (bug 7168359). Results with the fixed release will be added here.
+
 Starting with cuBLAS 13.0.0, `cublasGemmEx` with `CUBLAS_GEMM_DEFAULT` selects `volta_sgemm_32x128_nn` for a 4096 x 4096 x 4096 FP32 GEMM on a GeForce GTX 1660 SUPER (TU116, sm_75). cuBLAS 12.9.3 selects `volta_sgemm_128x128_nn` for the same call. The 128x128 kernel is still in cuBLAS 13 and runs at the same speed when it is requested with `CUBLAS_GEMM_ALGO6`. The regression is in kernel selection, not in the kernels.
 
 - `CUBLAS_GEMM_DEFAULT`: 4.77 TFLOPS on cuBLAS 12.9.3, 2.83 TFLOPS on cuBLAS 13.10.1 (1.69x slower).
